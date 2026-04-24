@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análisis de Herramientas de Auditoria Web</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #0f172a;
+            color: #f1f5f9;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e3a8a, #2563eb);
+            padding: 40px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            font-weight: 600;
+        }
+
+        nav {
+            background: #1e293b;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #e2e8f0;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+            padding: 30px 0;
+        }
+
+        section {
+            margin-bottom: 50px;
+            background: #1e293b;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+        }
+
+        section h2 {
+            margin-bottom: 15px;
+            color: #38bdf8;
+        }
+
+        section img {
+            width: 100%;
+            border-radius: 10px;
+            margin: 15px 0;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #020617;
+            margin-top: 30px;
+        }
+
+        .highlight {
+            color: #22c55e;
+            font-weight: 600;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Análisis de Herramientas de Auditoria Web</h1>
+</header>
+
+<nav>
+    <a href="#auditoria">Auditoría Web</a>
+    <a href="#areas">Áreas Clave</a>
+    <a href="#beneficios">Beneficios</a>
+    <a href="#proceso">Proceso</a>
+    <a href="#lighthouse">Lighthouse</a>
+    <a href="#pagespeed">PageSpeed</a>
+    <a href="#casos">Casos de Éxito</a>
+</nav>
+
+<div class="container">
+
+<section id="auditoria">
+    <h2>¿Qué es una auditoría web?</h2>
+    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71" alt="Auditoría web">
+    <p>
+        Una auditoría web es un proceso de evaluación y análisis exhaustivo de un sitio web para identificar problemas y oportunidades de mejora en aspectos como <span class="highlight">usabilidad, diseño, SEO y ciberseguridad</span>.
+        Su objetivo es mejorar la experiencia del usuario, aumentar la visibilidad en buscadores y proteger la información.
+    </p>
+</section>
+
+<section id="areas">
+    <h2>Áreas clave</h2>
+    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f" alt="Análisis web">
+    <p>
+        La usabilidad es la facilidad con la que los usuarios navegan en una web. Una auditoría permite detectar problemas como:
+    </p>
+    <ul>
+        <li>Enlaces rotos</li>
+        <li>Velocidad de carga lenta</li>
+        <li>Problemas en móviles</li>
+        <li>Menús confusos</li>
+    </ul>
+    <p>
+        La <span class="highlight">velocidad de carga</span> es clave: si una web tarda demasiado, el usuario abandona antes de ver el contenido.
+    </p>
+</section>
+
+<section id="beneficios">
+    <h2>Beneficios</h2>
+    <img src="https://images.unsplash.com/photo-1556157382-97eda2d62296" alt="SEO análisis">
+    <p>
+        Las herramientas de auditoría SEO analizan etiquetas HTML como:
+    </p>
+    <ul>
+        <li>Título y meta descripción</li>
+        <li>Encabezados H1-H6</li>
+        <li>Etiqueta canonical y hreflang</li>
+        <li>Meta viewport</li>
+    </ul>
+    <p>
+        Generan informes técnicos detallados para mejorar el rendimiento del sitio.
+    </p>
+</section>
+
+<section id="proceso">
+    <h2>Proceso Típico</h2>
+    <img src="https://images.unsplash.com/photo-1551434678-e076c223a692" alt="Proceso auditoría">
+    <p>
+        Para realizar una auditoría web se utilizan herramientas especializadas enfocadas en:
+    </p>
+    <ul>
+        <li>Velocidad y rendimiento</li>
+        <li>SEO</li>
+        <li>Contenido</li>
+        <li>Diseño web</li>
+    </ul>
+</section>
+
+<section id="lighthouse">
+    <h2>¿Qué es Google Lighthouse?</h2>
+    <img src="https://images.unsplash.com/photo-1581091215367-59ab6b2a0f0c" alt="Lighthouse">
+    <p>
+        Google Lighthouse es una herramienta gratuita que analiza el rendimiento, accesibilidad y SEO de un sitio web.
+    </p>
+
+    <h3>Métricas principales:</h3>
+    <ul>
+        <li><b>FCP:</b> Primer contenido visible</li>
+        <li><b>TBT:</b> Tiempo de bloqueo</li>
+        <li><b>Speed Index:</b> Velocidad visual</li>
+        <li><b>LCP:</b> Elemento principal cargado</li>
+        <li><b>CLS:</b> Cambios de diseño</li>
+    </ul>
+</section>
+
+<section id="pagespeed">
+    <h2>PageSpeed Insights</h2>
+    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c" alt="PageSpeed">
+    <p>
+        PageSpeed Insights usa Lighthouse y datos reales para medir rendimiento.
+    </p>
+    <ul>
+        <li>LCP menor a 2.5 segundos</li>
+        <li>CLS menor a 0.1</li>
+        <li>INP mejora la interacción</li>
+    </ul>
+
+    <h3>Comparación:</h3>
+    <p>
+        Usa <span class="highlight">Lighthouse</span> para optimización técnica y <span class="highlight">PageSpeed Insights</span> para validar resultados reales.
+    </p>
+</section>
+
+<section id="casos">
+    <h2>Casos de éxito</h2>
+    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="Caso de éxito">
+    <p>
+        Tinder mejoró su rendimiento web mediante:
+    </p>
+    <ul>
+        <li>Implementación PWA</li>
+        <li>Uso de React (SPA)</li>
+        <li>Optimización con Webpack</li>
+        <li>Lazy loading y caché</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Fuentes APA</h2>
+    <p>
+        PageSpeed Insights clasifica la velocidad usando métricas como FCP y DOM Content Loaded.
+        Si ambas están en el tercio superior, la página se considera rápida.
+    </p>
+</section>
+
+</div>
+
+<footer>
+    <p>© 2026 - Proyecto de Auditoría Web | Diseño Profesional</p>
+</footer>
+
+</body>
+</html>
